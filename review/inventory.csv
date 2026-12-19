@@ -1,0 +1,118 @@
+path,bytes,area,imports,exports,route or test,changed
+.gitignore,116,.gitignore,,,,no
+CHANGELOG.md,16707,CHANGELOG.md,,,,no
+LICENSE,34020,LICENSE,,,,no
+LICENSE-CONTENT.txt,19018,LICENSE-CONTENT.txt,,,,no
+NOTICE,786,NOTICE,,,,no
+README.md,4239,README.md,,,,no
+app/assess/[subject]/page.tsx,11696,app,"next/navigation, ../../../lib/actions, ../../../lib/store, ../../../lib/view, ../../../src/bases, ../../../src/register, ../../../src/types, ../../../src/workspace, ../../components/EvidenceLine, ../../components/FileField",Workspace,/assess/[subject],no
+app/assess/page.tsx,3981,app,"../../lib/view, ../../src/workspace",Queue,/assess,no
+app/assessment/page.tsx,168,app,next/navigation,Testing,/assessment,no
+app/changes/page.tsx,1677,app,"node:fs, node:path, react",Changes,/changes,no
+app/components/Chrome.tsx,10147,app,"next/link, next/navigation, react, ./Icons","Route, NavGroup, SideNav, RailToggle, ThemeToggle, TopBar, Ring, PageFade",,no
+app/components/EvidenceLine.tsx,1766,app,"../../lib/actions, ../../lib/evidenceFiles, ../../lib/store, ../../src/types",EvidenceLine,,no
+app/components/FileField.tsx,788,app,../../src/evidenceTypes,FileField,,no
+app/components/Icons.tsx,4002,app,react,"Icon, ROUTE_ICON",,no
+app/components/RowActions.tsx,1992,app,"../../lib/actions, ../../src/labels, ../../src/types","RowActions, FlowCheck",,no
+app/components/ScrollTo.tsx,892,app,"react, next/navigation",ScrollTo,,no
+app/controls/[sys]/[ctl]/page.tsx,4272,app,"next/navigation, ../../../../lib/actions, ../../../../lib/store, ../../../../lib/view, ../../../components/EvidenceLine, ../../../components/FileField",ControlDetail,/controls/[sys]/[ctl],no
+app/controls/page.tsx,3386,app,../../lib/view,Controls,/controls,no
+app/css.d.ts,24,app,,,,no
+app/dashboard/page.tsx,8614,app,"../../lib/store, ../../lib/view, ../../lib/progress",Dashboard,/dashboard,no
+app/engagements/page.tsx,5787,app,"../../lib/actions, ../../lib/store",Engagements,/engagements,no
+app/files/[eng]/[name]/route.ts,1314,app,"node:fs, node:path, ../../../../lib/store, ../../../../lib/evidenceFiles",GET,/files/[eng]/[name],no
+app/fonts/plex-sans-latin.woff2,40240,app,,,,no
+app/fonts/plex-serif-400.woff2,14916,app,,,,no
+app/fonts/plex-serif-600.woff2,15580,app,,,,no
+app/gaps/page.tsx,4469,app,../../lib/view,Gaps,/gaps,no
+app/globals.css,46974,app,,,,no
+app/guide/page.tsx,16197,app,,Guide,/guide,no
+app/layout.tsx,7043,app,"node:fs, node:path, react, next/font/local, next/link, ./components/ScrollTo, ./components/Chrome, ../lib/actions, ../lib/store, ../lib/progress, ../lib/view","dynamic, metadata, Layout",,no
+app/log/page.tsx,1149,app,../../lib/store,ChangeLog,/log,no
+app/obligations/page.tsx,3670,app,"../../lib/view, ../../src/views",CompanyObligations,/obligations,no
+app/page.tsx,5145,app,"../lib/actions, ../lib/store, ../lib/view, ../lib/progress",Home,/,no
+app/profile/page.tsx,6194,app,"../../lib/actions, ../../lib/store, ../../src/types",Profile,/profile,no
+app/questions/page.tsx,6133,app,"../../lib/actions, ../../lib/view",Questions,/questions,no
+app/register/[kind]/[id]/page.tsx,4447,app,"next/navigation, ../../../../lib/actions, ../../../../lib/store, ../../forms, ../../../../src/register",EditRecord,/register/[kind]/[id],no
+app/register/forms.tsx,12364,app,"../../lib/actions, ../../src/types, ../../src/types, ../../src/bases, ../../src/retention, ../../src/business, ../../src/labels, ../../src/types","CATS, ActivityForm, FlowForm, SystemForm, CounterpartyForm",,no
+app/register/new-flow/page.tsx,1085,app,"../../../lib/store, ../../../src/types, ../forms",NewFlow,/register/new-flow,no
+app/register/page.tsx,9421,app,"../../lib/view, ../../src/register, ../../src/types, ./forms, ../../src/bases, ../../src/retention, ../../src/business, ../../src/labels, ../components/RowActions",RegisterPage,/register,no
+app/scoping/ScopingForm.tsx,6263,app,"react, ../components/Icons","ScopingOption, ScopingQuestion, ScopingSection, ScopingForm",,no
+app/scoping/page.tsx,6044,app,"../../src/licences, ../../src/business, ../../lib/actions, ../../lib/store, ../../lib/view, ../../src/scoping, ./ScopingForm",Scoping,/scoping,no
+app/sector/[id]/page.tsx,9090,app,"../../../src/licences, next/navigation, ../../../lib/actions, ../../../lib/store, ../../../lib/view, ../../components/EvidenceLine, ../../components/FileField",SectorRule,/sector/[id],no
+app/sector/page.tsx,4790,app,"../../lib/actions, ../../lib/view, ../../src/views",SectorRules,/sector,no
+app/silos/page.tsx,3181,app,../../lib/view,Silos,/silos,no
+app/start/page.tsx,17543,app,,Start,/start,no
+app/team/page.tsx,7615,app,"../../lib/actions, ../../lib/store, ../../src/types",Team,/team,no
+app/workshop/page.tsx,5962,app,"../../lib/actions, ../../lib/store, ../../lib/view, ../../src/workshop, ../../src/types",Workshop,/workshop,no
+data-import/sector-rules-2026-12-01.csv,86992,data-import,,,,no
+data-import/sector-rules-2026-12-02.csv,108653,data-import,,,,no
+lib/actions.ts,44386,lib,"./evidenceFiles, next/headers, next/cache, next/navigation, ../src/rules.js, ../src/scoping.js, ../src/types.js, ../src/types.js, ./store","setPerson, setRole, switchEngagement, newEngagement, renameEngagement, resetDemoAction, saveScoping, upsertActivity, deleteActivity, upsertFlow, deleteFlow, setFlowValidation, upsertSystem, deleteSystem, upsertCounterparty, deleteCounterparty, recordObligation, recordControl, addQuestion, resolveQuestion, editQuestion, reopenQuestion, recordSectorResult, upgradeLibrary, saveProfile, archiveEngagement, restoreEngagement, deleteEngagement, clearResult, removeEvidence, setEscalator, setIncludeUnverified, signOffWorkshop, addPerson, updatePerson, addMember, removeMemberRole, clearAll",,no
+lib/evidenceFiles.ts,2571,lib,"node:crypto, node:fs, node:path, ../src/types, ./store, ../src/evidenceTypes","INLINE, saveUpload, filePath, checkFile, setAside",,no
+lib/progress.ts,5545,lib,"./store, ./view, ../src/types, ../src/workspace","StageState, Stage, Step, stages, nextSteps",,no
+lib/store.ts,12772,lib,"../src/retention, node:fs, node:path, next/headers, ../src/library.js, ../src/scoping.js, ../src/types.js, ../tests/fixture.js","DATA, DEMO_ID, CURRENT_LIBRARY, LIBRARY_CHANGES, changesSince, LogEntry, Store, getLibrary, getQuestionnaire, readTeam, writeTeam, currentPerson, memberOf, listEngagements, visibleTo, currentEngagementId, readStore, writeStore, createEngagement, removeEngagementFile, readEngagement, clearAllData, resetDemo, ROLES, currentRole, currentActor, ROLE_LABEL, nextId",,no
+lib/view.ts,6124,lib,"../src/conditions.js, ../src/types.js, ../src/views.js, ../src/workspace.js, ../src/gaps.js, ../src/rules.js, ../src/workshop.js, ../src/scoping.js, ../src/scoring.js, ./store","loadView, viewFor, Cell, controlGrid, obligationMatrix, companyView, siloView, sectorView, queueView, workspaceView, workshopView",,no
+library/v1.0.0/controls.yaml,8556,library,,,,no
+library/v1.0.0/manifest.yaml,681,library,,,,no
+library/v1.0.0/obligations.yaml,5812,library,,,,no
+library/v1.0.0/overlays.yaml,1992,library,,,,no
+library/v1.0.0/scoping.yaml,5627,library,,,,no
+library/v1.1.0/controls.yaml,8556,library,,,,no
+library/v1.1.0/manifest.yaml,681,library,,,,no
+library/v1.1.0/obligations.yaml,5812,library,,,,no
+library/v1.1.0/overlays.yaml,3883,library,,,,no
+library/v1.1.0/scoping.yaml,8159,library,,,,no
+library/v1.1.0/sector_rules.yaml,107963,library,,,,no
+library/v1.2.0/controls.yaml,8556,library,,,,no
+library/v1.2.0/manifest.yaml,681,library,,,,no
+library/v1.2.0/obligations.yaml,5812,library,,,,no
+library/v1.2.0/overlays.yaml,3883,library,,,,no
+library/v1.2.0/scoping.yaml,8159,library,,,,no
+library/v1.2.0/sector_rules.yaml,131497,library,,,,no
+library/v1.3.0/controls.yaml,8556,library,,,,no
+library/v1.3.0/manifest.yaml,681,library,,,,no
+library/v1.3.0/obligations.yaml,5812,library,,,,no
+library/v1.3.0/overlays.yaml,3883,library,,,,no
+library/v1.3.0/scoping.yaml,9254,library,,,,no
+library/v1.3.0/sector_rules.yaml,144017,library,,,,no
+library/v1.4.0/controls.yaml,8556,library,,,,no
+library/v1.4.0/manifest.yaml,681,library,,,,no
+library/v1.4.0/obligations.yaml,5812,library,,,,no
+library/v1.4.0/overlays.yaml,3883,library,,,,no
+library/v1.4.0/scoping.yaml,9548,library,,,,no
+library/v1.4.0/sector_rules.yaml,145231,library,,,,no
+next-env.d.ts,262,next-env.d.ts,,,,no
+next.config.mjs,412,next.config.mjs,,,,no
+package-lock.json,83457,package-lock.json,,,,no
+package.json,940,package.json,,,,no
+scripts/import-rules.ts,16367,scripts,"Suggested DPDPA obligation, node:fs, node:path, yaml, ../src/licences.js, ../src/business.js, ../src/library.js","parseCsv, OVERLAY_IDS, parseDate, parseRetention, parseFrequency, mismatchWarnings, convert",,no
+scripts/update.mjs,1932,scripts,"node:fs, node:child_process, node:os, node:path",,,no
+src/bases.ts,908,src,,"BASIS_LABELS, basisLabel",,no
+src/business.ts,2070,src,,"BusinessActivity, BUSINESS_ACTIVITIES, BUSINESS_CODES, businessLabel, BUSINESS_BY_LABEL, clientDoes",,no
+src/conditions.ts,4659,src,./types.js,"Scope, Condition, CONDITION_KEYS, evaluate, activityScope, systemScope, registerScope",,no
+src/demo.ts,2338,src,"node:path, ./gaps.js, ./library.js, ./rules.js, ./types.js, ../tests/fixture.js",,,no
+src/evidenceTypes.ts,710,src,,"MAX_BYTES, ALLOWED, ACCEPT",,no
+src/gaps.ts,19577,src,"./retention.js, ./business.js, ./conditions.js, ./library.js, ./bases.js, ./rules.js, ./scoring.js, ./types.js","Gap, SectorHint, SectorApplicability, CoverageItem, Applicability, Assessment, ruleActive, assess, suggestOverlays",,no
+src/labels.ts,816,src,./types.js,"FLOW_TYPE_LABEL, flowTypeLabel, VALIDATION_LABEL",,no
+src/library.ts,7955,src,"node:fs, node:path, yaml, ./licences.js, ./business.js, ./conditions.js, Retention period (structured), How often (structured), Licence codes, Business activity","Control, Obligation, Overlay, SectorRule, PeriodUnit, Period, Retention, Frequency, Manifest, Library, loadLibrary",,no
+src/licences.ts,3658,src,,"Licence, LICENCES, NO_LISTED_LICENCE, LICENCE_CODES, licenceLabel, LICENCE_BY_LABEL",,no
+src/register.ts,655,src,./types.js,"ActivityFacts, activityFacts",,no
+src/retention.ts,5176,src,"./library.js, ./types.js","DELETION_LABEL, toDays, retentionRecorded, describeRetention, retentionHint, migrateFlowRetention",,no
+src/rules.ts,5350,src,"./retention.js, ./types.js, ./types.js","TIER_CAP, bestTier, effectiveControlScore, effectiveObligationStatus, RuleViolation, assertCanRecordControl, assertCanRaiseControl, assertVersion, GateReport, assessmentGate",,no
+src/scoping.ts,6574,src,"./licences.js, ./business.js, node:fs, node:path, yaml, ./gaps.js, ./library.js, ./types.js","QType, Question, AnswerCond, Questionnaire, Answers, ScopingResult, loadQuestionnaire, validateAnswers, runScoping, ScopingDiscrepancy, reconcileScoping",,no
+src/scoring.ts,5885,src,"./conditions.js, ./library.js, ./types.js","isHighRisk, targetFor, ControlReading, LikelihoodResult, likelihood, ImpactEscalator, ImpactResult, impact, Band, band",,no
+src/types.ts,9851,src,,"FlowType, DataCategory, SENSITIVE_CATEGORIES, VolumeBand, TriState, LawfulBasis, ValidationStatus, CounterpartyRole, Role, ProcessingActivity, RetentionUnit, DeletionMethod, ActivityRetention, UNASSIGNED, Counterparty, Flow, System, Register, EvidenceTier, Evidence, EvidenceFile, ObligationStatus, ENTITY, ObligationResult, ControlScore, ControlResult, Escalator, EscalatorRecord, OpenQuestion, ClientProfile, Person, Member, Engagement",,no
+src/views.ts,8501,src,"./conditions.js, ./gaps.js, ./library.js, ./types.js","notApplicableReason, RollupState, CompanyObligationRow, companyObligations, SiloView, siloViews, Freshness, STALE_AFTER_DAYS, freshness, SectorRow, sectorOverview",,no
+src/workshop.ts,2434,src,"./gaps.js, ./types.js","ESCALATOR_INFO, Suggestion, escalatorSuggestions",,no
+src/workspace.ts,7569,src,"./retention.js, ./conditions.js, ./gaps.js, ./library.js, ./rules.js, ./scoring.js, ./types.js","SubjectKind, WorkItem, Subject, subjects, workItems, QueueRow, workQueue",,no
+tests/business.test.ts,2978,tests,"vitest, node:path, ../src/gaps.js, ../src/library.js, ../src/scoring.js, ../src/conditions.js, ./fixture.js",,tests/business.test.ts,no
+tests/engine.test.ts,9051,tests,"vitest, node:fs, node:os, node:path, ../src/conditions.js, ../src/gaps.js, ../src/library.js, ../src/rules.js, ../src/scoring.js, ./fixture.js",,tests/engine.test.ts,no
+tests/fixture.ts,4603,tests,../src/types.js,"V, sampleEngagement, addEvidence, ob, ctl",tests/fixture.ts,no
+tests/register.test.ts,2718,tests,"vitest, node:path, ../src/conditions.js, ../src/gaps.js, ../src/library.js, ../src/register.js, ../src/rules.js, ../src/types.js, ../src/views.js, ./fixture.js",,tests/register.test.ts,no
+tests/retention.test.ts,6125,tests,"vitest, node:path, ../src/gaps.js, ../src/library.js, ../src/retention.js, ../src/rules.js, ../src/types.js, ../src/workspace.js, ./fixture.js",,tests/retention.test.ts,no
+tests/scoping.test.ts,3288,tests,"vitest, node:path, ../src/library.js, ../src/scoping.js, ./fixture.js",,tests/scoping.test.ts,no
+tests/sector.test.ts,15586,tests,"vitest, node:fs, node:os, node:path, ../scripts/import-rules.js, ../src/gaps.js, ../src/library.js, ../src/scoping.js, ../src/types.js, ../src/views.js, ./fixture.js",,tests/sector.test.ts,no
+tests/views.test.ts,4623,tests,"vitest, node:path, ../src/gaps.js, ../src/library.js, ../src/types.js, ../src/views.js, ./fixture.js",,tests/views.test.ts,no
+tests/workshop.test.ts,1745,tests,"vitest, node:path, ../src/gaps.js, ../src/library.js, ../src/workshop.js, ./fixture.js",,tests/workshop.test.ts,no
+tests/workspace.test.ts,3444,tests,"vitest, node:path, ../src/gaps.js, ../src/library.js, ../src/types.js, ../src/workspace.js, ./fixture.js",,tests/workspace.test.ts,no
+tsconfig.json,527,tsconfig.json,,,,no

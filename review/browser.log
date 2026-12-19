@@ -1,0 +1,38 @@
+   ▲ Next.js 15.5.29
+   - Local:        http://127.0.0.1:3117
+   - Network:      http://127.0.0.1:3117
+
+ ✓ Starting...
+ ✓ Ready in 530ms
+/ /
+/profile /profile
+/scoping /scoping
+/dashboard /dashboard
+/team /team
+/assessment /assessment
+/silos /silos
+/guide /guide
+/questions /questions
+/assess /assess
+/register /register
+/gaps /gaps
+/start /start
+/engagements /engagements
+/sector /sector
+/workshop /workshop
+/controls /controls
+/obligations /obligations
+/log /log
+/changes /changes
+/register/new-flow /register/new-flow
+/assess/[subject] /assess/ENTITY
+/register/[kind]/[id] /register/activity/PA-001
+/sector/[id] /sector/CERTIN001
+/controls/[sys]/[ctl] /controls/SYS-001/DP-T01
+   ▲ Next.js 15.5.29
+   - Local:        http://127.0.0.1:3117
+   - Network:      http://127.0.0.1:3117
+
+ ✓ Starting...
+ ✓ Ready in 324ms
+Restart and persistence passed

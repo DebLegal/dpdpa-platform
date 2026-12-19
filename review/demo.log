@@ -1,0 +1,32 @@
+
+Acme Retail Pvt Ltd (fictional) | library v1.0.0
+Phase 3 gate: OPEN | red flags: 1
+Overlays suggested: financial, employee, marketing, cross_border | active: employee, cross_border
+
+GAP REGISTER
+Band      Score  L x I  Key                Finding
+Critical     12  4 x 3  OB-09|ENTITY       Data principal rights: not met for the organisation [provisional]
+High          9  3 x 3  DP-T01|SYS-003     Encryption at rest on every system holding personal data: 1 vs target 3 on SYS-003
+High          9  3 x 3  OB-12|PA-003       Processor engagement: not met for PA-003 [provisional] {processor_without_contract}
+High          8  4 x 2  DP-T11|SYS-001     Data principal request execution capability: 1 vs target 2 on SYS-001
+High          8  4 x 2  DP-T12|SYS-002     Consent artefact integrity: 1 vs target 2 on SYS-002
+High          8  4 x 2  OB-01|PA-002       Notice: not met for PA-002 [provisional]
+Medium        6  3 x 2  DP-T09|SYS-001     Retention automation and deletion job: 2 vs target 3 on SYS-001
+Medium        6  3 x 2  DP-T14|SYS-002     Data residency and cross-border transfer enforcement: 2 vs target 4 on SYS-002
+Medium        6  3 x 2  OB-02|PA-002       Consent validity: partial for PA-002
+Medium        6  3 x 2  OB-13|PA-002       Cross-border transfer: not met for PA-002 [provisional]
+
+OPEN OBLIGATIONS (met on paper, control below target)
+  OB-08|PA-001: Met on paper; paired control(s) below target: DP-T09|SYS-001. Not closed (F.2 step 6).
+
+EVIDENCE ADJUSTMENTS
+  DP-T12|SYS-002: score 3 capped to 1 by evidence tier (E.1/G.1)
+  OB-01|PA-002: met downgraded to not_met (no tier 1-3 evidence, G.1)
+
+NOT YET ASSESSED: 66 applicable obligation/control tests
+
+Workshop view for OB-09|ENTITY:
+  - Obligation not_met -> 3
+  - Weakest paired control DP-T11 on SYS-001: 1 vs target 2 -> 3
+  - Obligation not met and a paired control is absent (score 1) -> 4
+  - Financial, health, biometric or government ID data -> 3

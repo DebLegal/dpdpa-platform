@@ -1,0 +1,53 @@
+
+> everything-tmt-dpdpa-playbook@0.19.0 build
+> next build
+
+   ▲ Next.js 15.5.29
+   - Experiments (use with caution):
+     · serverActions
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 7.0s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/2) ...
+ ✓ Generating static pages (2/2)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ƒ /                                      174 B         103 kB
+├ ƒ /_not-found                            998 B         104 kB
+├ ƒ /assess                                174 B         103 kB
+├ ƒ /assess/[subject]                      591 B         103 kB
+├ ƒ /assessment                            174 B         103 kB
+├ ƒ /changes                               174 B         103 kB
+├ ƒ /controls                              174 B         103 kB
+├ ƒ /controls/[sys]/[ctl]                  591 B         103 kB
+├ ƒ /dashboard                             174 B         103 kB
+├ ƒ /engagements                           174 B         103 kB
+├ ƒ /files/[eng]/[name]                    174 B         103 kB
+├ ƒ /gaps                                  174 B         103 kB
+├ ƒ /guide                                 174 B         103 kB
+├ ƒ /log                                   174 B         103 kB
+├ ƒ /obligations                           174 B         103 kB
+├ ƒ /profile                               174 B         103 kB
+├ ƒ /questions                             174 B         103 kB
+├ ƒ /register                              174 B         103 kB
+├ ƒ /register/[kind]/[id]                  174 B         103 kB
+├ ƒ /register/new-flow                     174 B         103 kB
+├ ƒ /scoping                             2.67 kB         105 kB
+├ ƒ /sector                                174 B         103 kB
+├ ƒ /sector/[id]                           591 B         103 kB
+├ ƒ /silos                                 174 B         103 kB
+├ ƒ /start                                 174 B         103 kB
+├ ƒ /team                                  174 B         103 kB
+└ ƒ /workshop                              174 B         103 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB
+  ├ chunks/874-33db407537d97a22.js       46.6 kB
+  └ other shared chunks (total)          1.92 kB
+
+
+ƒ  (Dynamic)  server-rendered on demand
+
